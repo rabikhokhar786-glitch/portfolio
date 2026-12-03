@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#89AACC"/>
+      <stop offset="100%" stop-color="#4E85BF"/>
+    </linearGradient>
+    <radialGradient id="bg2" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1A222C"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <g stroke="#222" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="800"/>
+    <line x1="400" y1="0" x2="400" y2="800"/>
+    <line x1="680" y1="0" x2="680" y2="800"/>
+    <line x1="0" y1="160" x2="800" y2="160"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="0" y1="640" x2="800" y2="640"/>
+  </g>
+  <circle cx="400" cy="400" r="220" stroke="#2D3846" stroke-width="1.5"/>
+  <circle cx="400" cy="400" r="140" stroke="url(#g2)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <rect x="120" y="156" width="560" height="4" fill="url(#g2)"/>
+  <text x="145" y="455" fill="#F5F5F5" font-family="Georgia, serif" font-style="italic" font-size="220" letter-spacing="-8">Aa</text>
+  <text x="145" y="610" fill="#878787" font-family="Arial, sans-serif" font-size="18" letter-spacing="8">MONOLITH SPECIMEN / 02</text>
+  <text x="615" y="610" fill="#89AACC" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">26</text>
+</svg>

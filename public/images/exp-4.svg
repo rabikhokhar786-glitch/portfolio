@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="h4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111"/>
+      <stop offset="50%" stop-color="#89AACC"/>
+      <stop offset="100%" stop-color="#111"/>
+    </linearGradient>
+    <linearGradient id="sky4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="55%" stop-color="#1A2B3D"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky4)"/>
+  <rect x="0" y="420" width="800" height="2" fill="url(#h4)"/>
+  <g stroke="#89AACC" stroke-opacity="0.22" stroke-width="1">
+    <line x1="0" y1="450" x2="800" y2="450"/>
+    <line x1="0" y1="478" x2="800" y2="478"/>
+    <line x1="0" y1="510" x2="800" y2="510"/>
+    <line x1="0" y1="548" x2="800" y2="548"/>
+    <line x1="0" y1="592" x2="800" y2="592"/>
+    <line x1="0" y1="644" x2="800" y2="644"/>
+    <line x1="0" y1="704" x2="800" y2="704"/>
+  </g>
+  <ellipse cx="400" cy="420" rx="260" ry="70" fill="#4E85BF" fill-opacity="0.16"/>
+  <circle cx="400" cy="360" r="95" stroke="#89AACC" stroke-opacity="0.5" stroke-width="1"/>
+</svg>

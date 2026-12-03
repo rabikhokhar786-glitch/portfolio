@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#89AACC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1F2B38" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="cubeSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B2430" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0C0F14" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#09090B"/>
+  <g transform="translate(400 220)">
+    <polygon points="0,0 160,92 0,184 -160,92" fill="url(#cubeTop)" stroke="#89AACC" stroke-opacity="0.7" stroke-width="1.5"/>
+    <polygon points="-160,92 0,184 0,368 -160,276" fill="url(#cubeSide)" stroke="#2F3D4C" stroke-width="1.5"/>
+    <polygon points="160,92 0,184 0,368 160,276" fill="#10141B" stroke="#4E85BF" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(260 360)" opacity="0.65">
+    <polygon points="0,0 100,58 0,116 -100,58" fill="url(#cubeTop)" stroke="#89AACC" stroke-opacity="0.5"/>
+    <polygon points="-100,58 0,116 0,232 -100,174" fill="url(#cubeSide)" stroke="#26313D"/>
+    <polygon points="100,58 0,116 0,232 100,174" fill="#0D1117" stroke="#26313D"/>
+  </g>
+  <g transform="translate(540 360)" opacity="0.65">
+    <polygon points="0,0 100,58 0,116 -100,58" fill="url(#cubeTop)" stroke="#89AACC" stroke-opacity="0.5"/>
+    <polygon points="-100,58 0,116 0,232 -100,174" fill="url(#cubeSide)" stroke="#26313D"/>
+    <polygon points="100,58 0,116 0,232 100,174" fill="#0D1117" stroke="#26313D"/>
+  </g>
+</svg>
