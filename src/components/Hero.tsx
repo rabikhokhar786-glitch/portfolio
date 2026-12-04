@@ -75,7 +75,7 @@ export function Hero({ ready = true }: HeroProps) {
         </p>
 
         <h1 className="text-6xl md:text-8xl lg:text-9xl font-display italic leading-[0.9] tracking-tight text-text-primary mb-6 name-reveal">
-          Michael Smith
+          Muhammad Rabeeya
         </h1>
 
         <p className="text-base md:text-lg text-muted mb-6 blur-in">
